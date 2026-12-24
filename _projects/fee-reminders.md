@@ -1,7 +1,7 @@
 ---
 order: 3
 title: "Automated fee reminders"
-headline: "A small script that took over the reminder emails"
+headline: "A small script that got more students paying on time"
 summary: "Staff already colour-coded a spreadsheet to track fees. I turned those colours into automatic reminder emails, with no new tool for anyone to learn."
 color: "#f7e6bd"
 text: "#1d1607"
@@ -13,16 +13,23 @@ status: "Still in use after I left"
 stack: ["Google Apps Script", "Google Sheets", "Gmail", "Claude"]
 links: []
 
-visual: steps
-steps:
-  - "A staff member colours the cell: purple for owing, green for paid"
-  - "The script reads the colours and finds who still owes"
-  - "Each of those students gets a reminder email"
+visual: bars
+bars:
+  title: "Students paid up before orientation"
+  items:
+    - label: "Before"
+      percent: 50
+      show: "about 50%"
+    - label: "After"
+      percent: 70
+      show: "about 70%"
+      strong: true
+  note: "My own estimate across about 80 students a month."
 ---
 
 ## The problem
 
-I looked after the class lists for several student groups each month. Chasing unpaid fees meant writing each reminder email by hand, and many students still paid only on orientation day or when classes began.
+Every month I looked after the class lists for about 80 students. About half hadn't paid by orientation day, and some still hadn't paid when classes began. Each reminder was a separate email written by hand.
 
 ## What I did
 
@@ -34,4 +41,4 @@ The team already tracked payments in a shared sheet: purple for fees owing, gree
 
 ## The result
 
-More students paid before orientation, and I got back about an hour a day, by my own estimate. Earlier payment also meant seats and orientation kits could be confirmed in advance. The college still uses it.
+By my estimate, students paying before orientation rose from about 50% to about 70%, and I got back about an hour a day. Earlier payment also meant seats and orientation kits could be confirmed in advance. The college still uses it.
