@@ -1,0 +1,14 @@
+# The picture at the top of the home page: two phone screens and two small cards.
+# Screens are 540 x 1050 images in assets/img.
+phones: ["hair-home.jpg", "hair-plan.jpg"]
+
+dots:
+  title: "20+ defects logged"
+  note: "14 fixed by the vendor"
+  total: 20
+  filled: 14
+
+bars:
+  title: "2,264 job posts read"
+  note: "2 passed every rule"
+  widths: [100, 19.3, 3]

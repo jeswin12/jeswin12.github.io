@@ -1,0 +1,51 @@
+{%- assign me = site.data.profile -%}
+{%- capture title -%}{% if page.title and page.layout == "project" %}{{ page.title }}: {{ page.headline }} | {{ me.name }}{% elsif page.title %}{{ page.title }} | {{ me.name }}{% else %}{{ me.name }} | {{ me.role }}{% endif %}{%- endcapture -%}
+{%- assign desc = page.summary | default: site.description -%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title | escape }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title | escape }}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/img/share.png' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="{{ page.color | default: '#0b3f43' }}">
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preload" href="{{ '/assets/fonts/display.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+<a class="name" href="{{ '/' | relative_url }}">{{ me.name }}</a>
+<nav aria-label="Main">
+<a href="{{ '/#work' | relative_url }}">Work</a>
+<a href="{{ '/#experience' | relative_url }}">Experience</a>
+<a href="{{ '/#credentials' | relative_url }}">Credentials</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer id="contact">
+<div class="in">
+<h2>Get in touch</h2>
+<p>{{ me.looking_for }}</p>
+<p class="mail"><a href="mailto:{{ me.email }}">{{ me.email }}</a></p>
+<ul>
+{% if me.linkedin != "" %}<li><a href="{{ me.linkedin }}">LinkedIn</a></li>{% endif %}
+{% if me.github != "" %}<li><a href="{{ me.github }}">GitHub</a></li>{% endif %}
+{% if me.resume != "" %}<li><a href="{{ me.resume | relative_url }}">Resume (PDF)</a></li>{% endif %}
+</ul>
+<p class="small">{{ me.location }}. {{ me.availability }}.</p>
+</div>
+</footer>
+</body>
+</html>

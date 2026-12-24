@@ -1,0 +1,15 @@
+{%- comment -%} Draws a project's picture from its settings: phones, dots, bars, steps or image. {%- endcomment -%}
+{%- assign p = include.p -%}
+{%- case p.visual -%}
+{%- when "phones" -%}
+<div class="phones">{% for i in p.images limit: 3 %}<div class="phone"><img src="{{ '/assets/img/' | append: i.file | relative_url }}" alt="{{ i.alt | escape }}" width="540" height="1050"></div>{% endfor %}</div>
+{%- when "dots" -%}
+<figure class="dots"><div class="grid" aria-hidden="true">{% for n in (1..p.dots.total) %}<i{% if n <= p.dots.filled %} class="on"{% endif %}></i>{% endfor %}</div>
+<figcaption><b>{{ p.dots.total_label }}</b><span>{{ p.dots.filled_label }}</span></figcaption></figure>
+{%- when "bars" -%}
+<figure class="bars"><b class="t">{{ p.bars.title }}</b>{% for b in p.bars.items %}<div class="bar{% if b.strong %} strong{% endif %}"><div class="l"><span>{{ b.label }}</span><b>{{ b.show }}</b></div><div class="track"><i style="width:{{ b.percent }}%"></i></div></div>{% endfor %}{% if p.bars.note %}<figcaption>{{ p.bars.note }}</figcaption>{% endif %}</figure>
+{%- when "steps" -%}
+<ol class="steps">{% for s in p.steps %}<li><b>{{ forloop.index }}</b><span>{{ s }}</span></li>{% endfor %}</ol>
+{%- when "image" -%}
+<div class="shot"><img src="{{ '/assets/img/' | append: p.image | relative_url }}" alt="{{ p.image_alt | escape }}"></div>
+{%- endcase -%}

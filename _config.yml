@@ -1,0 +1,20 @@
+# Site settings. You rarely need to touch this file.
+title: Jeswin Joy
+description: "Jeswin Joy gets new software and AI tools working inside everyday operations. Case studies in AI implementation, automation and system rollout."
+url: "https://jeswin12.github.io"
+baseurl: ""
+lang: en
+
+collections:
+  projects:
+    output: true
+    permalink: /work/:name/
+
+defaults:
+  - scope: { path: "", type: projects }
+    values: { layout: project }
+
+plugins:
+  - jekyll-sitemap
+
+exclude: [README.md, HOW-TO-EDIT.md, Gemfile, Gemfile.lock, _templates, vendor]

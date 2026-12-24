@@ -1,0 +1,8 @@
+# Skill groups. Add a skill by adding a line under "items".
+
+- group: "Implementation"
+  items: ["Requirements and user stories", "User acceptance testing", "Go-live support", "Staff training", "Vendor coordination", "Procedures and checklists"]
+- group: "AI"
+  items: ["Claude and Gemini APIs", "Prompt design", "Structured output (JSON)", "Checking model output in code", "Claude Code and Cowork", "Google Apps Script automation"]
+- group: "Tools"
+  items: ["Jira", "Supabase", "Notion", "Google Workspace", "Microsoft 365", "MS Project", "GitHub"]

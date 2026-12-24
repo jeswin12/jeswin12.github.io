@@ -1,0 +1,22 @@
+# Jobs, newest first. Copy a whole block (from "- title" down) to add one.
+
+- title: "IT Operations Coordinator"
+  place: "A1 Global College of Health, Business and Technology, Waterloo, Canada"
+  dates: "Nov 2025 to Nov 2026"
+  points:
+    - "Business-side product owner for the college's new enrollment system: user stories, testing in Jira, go-live and staff training."
+    - "Wrote the student orientation procedure and checklist, and the technical-issue procedure for exam days. Staff still follow both."
+    - "Owned the master student list, audited it with Claude Cowork, and sent the sales director enrollment reports against target."
+    - "The campus's only tech support: set up workstations, phones, email and role-based access for each new hire."
+
+- title: "Process Control Operator"
+  place: "Brittles 'N More and The Fudgery Shoppe, Waterloo, Canada"
+  dates: "Oct 2024 to Nov 2025"
+  points:
+    - "Planned production, shipping and raw-material inventory with a 5-person team in daily stand-up style meetings, and kept GMP records accurate."
+
+- title: "Product Owner, academic capstone"
+  place: "Conestoga College, Waterloo, Canada"
+  dates: "Sept 2023 to Apr 2024"
+  points:
+    - "Led the backlog for a 6-person Scrum team that built a jewelry e-commerce site over 5 sprints, reprioritising after each review."

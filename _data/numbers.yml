@@ -1,0 +1,13 @@
+# Big numbers on the home page. Four or eight look best.
+# Only use numbers you could defend in an interview.
+
+heading: "One year at A1 Global College"
+items:
+  - number: "480+"
+    label: "new students welcomed across 12+ orientations"
+  - number: "40+"
+    label: "certification exam sessions run to standard procedure"
+  - number: "14+"
+    label: "new employees set up and cross-trained"
+  - number: "6"
+    label: "staff training sessions after go-live, about 30 people in each"

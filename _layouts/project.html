@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{%- assign all = site.projects | sort: "order" -%}
+<article class="case" style="--c:{{ page.color }};--t:{{ page.text }};--a:{{ page.accent }}">
+<header class="case-top"><div class="in">
+<div class="words">
+<p class="kind">{{ page.title }}</p>
+<h1>{{ page.headline }}</h1>
+<p class="lead">{{ page.summary }}</p>
+{% if page.links.size > 0 %}<p class="btns">{% for l in page.links %}<a class="btn" href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>{% endif %}
+</div>
+{% include visual.html p=page %}
+</div></header>
+<div class="in body">
+<dl class="facts">
+{% if page.role %}<div><dt>My role</dt><dd>{{ page.role }}</dd></div>{% endif %}
+{% if page.dates %}<div><dt>When</dt><dd>{{ page.dates }}</dd></div>{% endif %}
+{% if page.status %}<div><dt>Status</dt><dd>{{ page.status }}</dd></div>{% endif %}
+{% if page.stack.size > 0 %}<div><dt>Tools</dt><dd>{{ page.stack | join: ", " }}</dd></div>{% endif %}
+</dl>
+<div class="prose">{{ content }}</div>
+</div>
+</article>
+{%- assign next = all.first -%}{%- assign hit = false -%}
+{%- for p in all -%}{%- if hit -%}{%- assign next = p -%}{%- assign hit = false -%}{%- endif -%}{%- if p.url == page.url -%}{%- assign hit = true -%}{%- endif -%}{%- endfor -%}
+{% if next.url != page.url %}<a class="next" href="{{ next.url | relative_url }}" style="--c:{{ next.color }};--t:{{ next.text }}"><span class="in"><small>Next project</small><b>{{ next.headline }}</b></span></a>{% endif %}

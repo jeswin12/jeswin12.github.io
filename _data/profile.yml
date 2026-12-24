@@ -1,0 +1,24 @@
+# Your name, headline and contact details.
+# Keep the quote marks around text. Save the file and the site updates in a minute or two.
+
+name: "Jeswin Joy"
+role: "AI implementation and IT project coordination"
+headline: "I get new software and AI working inside everyday operations."
+intro: "I helped take a college enrollment system from user stories to go-live, automated the admin work around it, and ship my own AI products. CAPM certified, with a computer science degree."
+
+location: "Kerala, India"
+availability: "Open to remote roles worldwide"
+looking_for: "I'm looking for a full-time remote role in AI implementation, AI operations or IT project coordination."
+
+email: "jeswin269@gmail.com"
+linkedin: "https://www.linkedin.com/in/jeswinjoy-ai/"
+github: "https://github.com/jeswin12"
+resume: "/assets/Jeswin_Joy_Resume.pdf"
+
+# To change the photo: upload a square one to assets/img and write its name here.
+# Leave it empty ("") and the site shows no photo.
+photo: "jeswin.jpg"
+
+about:
+  - "I work between the software and the people who have to use it. At A1 Global College I wrote the requirements, tested what the vendor built, helped train the staff, and was the person they came to when something broke."
+  - "I use AI the same way: give the model real context, check what it returns, and keep a person on the decision. Claude writes much of the code in my projects. I decide what gets built, write the specs, test it and own the result."
