@@ -17,13 +17,13 @@ links:
 
 visual: phones
 images:
-  - file: "job-telegram.jpg"
-    alt: "Telegram chat where JobAgent reports a scan and sends two scored jobs"
+  - file: "job-funnel.jpg"
+    alt: "JobAgent dashboard: 12,529 jobs rejected in 10 days, with a chart from 12,588 seen to 59 that passed every check"
   - file: "job-list.jpg"
-    alt: "JobAgent web app listing scored jobs, with labels for verified and not verified"
-  - file: "job-detail.jpg"
-    alt: "One job in detail: score, why it fits, gaps and questions to ask"
-note: "Screens recreated with sample jobs."
+    alt: "JobAgent dashboard: scored jobs with labels such as verified and open to India"
+  - file: "job-insights.jpg"
+    alt: "JobAgent dashboard: only 1 in 213 jobs scanned was really open to someone in India"
+note: "Dashboard prototype with real scan data, 9 to 19 Dec 2026. Company names hidden."
 # These bars appear at the top of the case study text.
 bars:
   title: "One real scan, 14 December 2026"
