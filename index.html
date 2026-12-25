@@ -46,6 +46,6 @@ layout: default
 </div></section>
 
 <section id="credentials"><div class="in">
-<div><h2>Certificates</h2><ul>{% for c in site.data.credentials.certificates %}<li><b>{{ c.name }}</b><span>{{ c.by }}, {{ c.date }}</span>{% if c.link %}<a href="{{ c.link }}" aria-label="Verify {{ c.name | escape }}">Verify</a>{% endif %}</li>{% endfor %}</ul></div>
+<div><h2>Certificates</h2><ul>{% for c in site.data.credentials.certificates %}<li{% if c.badge %} class="has-badge"{% endif %}>{% if c.badge %}<img src="{{ '/assets/img/' | append: c.badge | relative_url }}" alt="" width="224" height="224">{% endif %}<div><b>{{ c.name }}</b><span>{{ c.by }}, {{ c.date }}</span>{% if c.note %}<span>{{ c.note }}</span>{% endif %}</div>{% if c.link %}<a href="{{ c.link }}" aria-label="Verify {{ c.name | escape }}">Verify</a>{% endif %}</li>{% endfor %}</ul></div>
 <div><h2>Education</h2><ul>{% for c in site.data.credentials.education %}<li><b>{{ c.name }}</b><span>{{ c.by }}, {{ c.date }}</span></li>{% endfor %}</ul></div>
 </div></section>
