@@ -17,9 +17,10 @@ layout: default
 {% if page.role %}<div><dt>My role</dt><dd>{{ page.role }}</dd></div>{% endif %}
 {% if page.dates %}<div><dt>When</dt><dd>{{ page.dates }}</dd></div>{% endif %}
 {% if page.status %}<div><dt>Status</dt><dd>{{ page.status }}</dd></div>{% endif %}
+{% if page.note %}<div><dt>Pictures</dt><dd>{{ page.note }}</dd></div>{% endif %}
 {% if page.stack.size > 0 %}<div><dt>Tools</dt><dd>{{ page.stack | join: ", " }}</dd></div>{% endif %}
 </dl>
-<div class="prose">{{ content }}</div>
+<div class="prose">{% if page.bars and page.visual != "bars" %}{% include visual.html p=page kind="bars" %}{% endif %}{{ content }}</div>
 </div>
 </article>
 {%- assign next = all.first -%}{%- assign hit = false -%}

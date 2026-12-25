@@ -1,6 +1,7 @@
 {%- comment -%} Draws a project's picture from its settings: phones, dots, bars, steps or image. {%- endcomment -%}
 {%- assign p = include.p -%}
-{%- case p.visual -%}
+{%- assign kind = include.kind | default: p.visual -%}
+{%- case kind -%}
 {%- when "phones" -%}
 <div class="phones">{% for i in p.images limit: 3 %}<div class="phone"><img src="{{ '/assets/img/' | append: i.file | relative_url }}" alt="{{ i.alt | escape }}" width="540" height="1050"></div>{% endfor %}</div>
 {%- when "dots" -%}

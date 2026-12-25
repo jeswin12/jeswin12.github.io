@@ -10,7 +10,7 @@ You can do everything in the browser, on github.com, on a laptop or phone. Open 
 | Certificates and education | `_data/credentials.yml` |
 | Big numbers | `_data/numbers.yml` |
 | Skills | `_data/skills.yml` |
-| Picture at the top of the home page | `_data/hero.yml` |
+| The two phones at the top of the home page | `_data/hero.yml` |
 | Resume | upload a new `Jeswin_Joy_Resume.pdf` to `assets/`, same name |
 
 ## Add a project

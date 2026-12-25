@@ -3,7 +3,6 @@ layout: default
 ---
 {%- assign me = site.data.profile -%}
 {%- assign work = site.projects | sort: "order" -%}
-{%- assign hero = site.data.hero -%}
 <section class="hero"><div class="in">
 <div class="words">
 <h1>{{ me.headline }}</h1>
@@ -11,11 +10,8 @@ layout: default
 <p class="btns"><a class="btn" href="#work">See my work</a>{% if me.resume != "" %}<a class="btn line" href="{{ me.resume | relative_url }}">Resume (PDF)</a>{% endif %}</p>
 <div class="who">{% if me.photo != "" %}<img src="{{ '/assets/img/' | append: me.photo | relative_url }}" alt="{{ me.name }}" width="76" height="76">{% endif %}<p><b>{{ me.location }}</b><br>{{ me.availability }}</p></div>
 </div>
-<div class="stage" aria-hidden="true">
-<svg class="sun" viewBox="0 0 600 600"><circle cx="300" cy="300" r="300"/></svg>
-{% for f in hero.phones limit: 2 %}<div class="phone p{{ forloop.index }}"><img src="{{ '/assets/img/' | append: f | relative_url }}" alt="" width="540" height="1050"></div>{% endfor %}
-{% if hero.dots %}<div class="card c1"><b>{{ hero.dots.title }}</b><div class="mini">{% for n in (1..hero.dots.total) %}<i{% if n <= hero.dots.filled %} class="on"{% endif %}></i>{% endfor %}</div><span>{{ hero.dots.note }}</span></div>{% endif %}
-{% if hero.bars %}<div class="card c2"><b>{{ hero.bars.title }}</b><div class="fun">{% for w in hero.bars.widths %}<i style="width:{{ w }}%"></i>{% endfor %}</div><span>{{ hero.bars.note }}</span></div>{% endif %}
+<div class="stage">
+{% for h in site.data.hero limit: 2 %}<a href="{{ h.link | relative_url }}"><span class="cap"><b>{{ h.name }}</b>{{ h.what }}</span><span class="phone"><img src="{{ '/assets/img/' | append: h.image | relative_url }}" alt="{{ h.name | escape }} on a phone" width="540" height="1050"></span></a>{% endfor %}
 </div>
 </div></section>
 
@@ -47,5 +43,6 @@ layout: default
 
 <section id="credentials"><div class="in">
 <div><h2>Certificates</h2><ul>{% for c in site.data.credentials.certificates %}<li{% if c.badge %} class="has-badge"{% endif %}>{% if c.badge %}<img src="{{ '/assets/img/' | append: c.badge | relative_url }}" alt="" width="224" height="224">{% endif %}<div><b>{{ c.name }}</b><span>{{ c.by }}, {{ c.date }}</span>{% if c.note %}<span>{{ c.note }}</span>{% endif %}</div>{% if c.link %}<a href="{{ c.link }}" aria-label="Verify {{ c.name | escape }}">Verify</a>{% endif %}</li>{% endfor %}</ul></div>
-<div><h2>Education</h2><ul>{% for c in site.data.credentials.education %}<li><b>{{ c.name }}</b><span>{{ c.by }}, {{ c.date }}</span></li>{% endfor %}</ul></div>
+<div><h2>Education</h2><ul>{% for c in site.data.credentials.education %}<li><b>{{ c.name }}</b><span>{{ c.by }}, {{ c.date }}</span></li>{% endfor %}</ul>
+{% for c in site.data.credentials.certificates %}{% if c.image %}<a class="cert" href="{{ '/assets/img/' | append: c.image | relative_url }}"><img src="{{ '/assets/img/' | append: c.image | relative_url }}" alt="{{ c.name | escape }} certificate awarded to {{ me.name | escape }}"><span>View my {{ c.short }} certificate</span></a>{% endif %}{% endfor %}</div>
 </div></section>

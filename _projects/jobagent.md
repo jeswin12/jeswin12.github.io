@@ -15,7 +15,16 @@ links:
   - label: "Code on GitHub"
     url: "https://github.com/jeswin12/JobAgent"
 
-visual: bars
+visual: phones
+images:
+  - file: "job-telegram.jpg"
+    alt: "Telegram chat where JobAgent reports a scan and sends two scored jobs"
+  - file: "job-list.jpg"
+    alt: "JobAgent web app listing scored jobs, with labels for verified and not verified"
+  - file: "job-detail.jpg"
+    alt: "One job in detail: score, why it fits, gaps and questions to ask"
+note: "Screens recreated with sample jobs."
+# These bars appear at the top of the case study text.
 bars:
   title: "One real scan, 14 December 2026"
   items:
